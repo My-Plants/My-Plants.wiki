@@ -2,7 +2,7 @@
 
 Raising plants that have a lot to consider, such as the time of watering, the time of powdering, the weather, etc …
 
-My Plants is an application that advises you to grow plants to suit plant’s environment through notifications.
+'My Plants' is an application that advises you to grow plants to suit plant’s environment through notifications.
 
 Target: People who are currently growing plants, who like plants, and who want to grow plants
 
