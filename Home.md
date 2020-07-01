@@ -27,6 +27,7 @@ Target: People who are currently growing plants, who like plants, and who want t
 6. Easily purchase plant-related supplies
 
 ## Technologies
+[more information](https://github.com/My-Plants/My-Plants/wiki/Technology)
 1. Weather API
 2. Plant dataset(excel file) parsing
 3. Calendar Implementation
