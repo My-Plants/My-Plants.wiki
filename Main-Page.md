@@ -1,4 +1,3 @@
-# My plants
 # Description
 
 Raising plants that have a lot to consider, such as the time of watering, the time of powdering, the weather, etc …
