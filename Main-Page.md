@@ -24,3 +24,10 @@ Target: People who are currently growing plants, who like plants, and who want t
 4. not familiar with plant can choose from a recommendation list
 5. can see my plant growth process through the diary
 6. Easily purchase plant-related supplies
+
+# Technologies
+1. Weather API
+2. Plant dataset(excel file) parsing
+3. Calendar Implementation
+4. Toast, Banner notification
+5. Naver Shopping interlicked
