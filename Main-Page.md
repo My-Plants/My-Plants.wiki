@@ -33,6 +33,7 @@ Target: People who are currently growing plants, who like plants, and who want t
 5. Naver Shopping interlicked
 
 ## Timeline
+<img width="768" alt="2" src="https://user-images.githubusercontent.com/62993351/86207524-b5ab7000-bba9-11ea-8087-f5015bf7fbdb.png">
 
 ## [Presentation](https://github.com/My-Plants/My-Plants/releases/tag/PPT)
 
