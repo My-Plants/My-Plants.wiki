@@ -35,6 +35,6 @@ Target: People who are currently growing plants, who like plants, and who want t
 
 ## Timeline
 
-## Presentation
+## [Presentation](https://github.com/My-Plants/My-Plants/releases/tag/PPT)
 
 ## [Demo Video](https://youtu.be/1gEEA9Ro8vk)
