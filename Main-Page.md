@@ -1,4 +1,4 @@
-# Description
+## Description
 
 Raising plants that have a lot to consider, such as the time of watering, the time of powdering, the weather, etc …
 
@@ -25,9 +25,15 @@ Target: People who are currently growing plants, who like plants, and who want t
 5. can see my plant growth process through the diary
 6. Easily purchase plant-related supplies
 
-# Technologies
+## Technologies
 1. Weather API
 2. Plant dataset(excel file) parsing
 3. Calendar Implementation
 4. Toast, Banner notification
 5. Naver Shopping interlicked
+
+## Timeline
+
+## Presentation
+
+## Demo Video
