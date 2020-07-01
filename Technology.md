@@ -1,8 +1,8 @@
 ## Weather API
 
-Get weather data from naver by Jsoup.
-Temperature and weather status is wrapped by <em> tag.
-Parsing brought weather data and get specific data with <em> tag.
+1. Get weather data from naver by Jsoup.
+2. Temperature and weather status is wrapped by <em> tag.
+3. Parsing brought weather data and get specific data with <em> tag.
 
 ## Notification
 파이어베이스로 알림 어캐 올렸는지 설명 좀 해 조라
