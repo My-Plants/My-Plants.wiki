@@ -6,6 +6,16 @@ Raising plants that have a lot to consider, such as the time of watering, the ti
 
 Target: People who are currently growing plants, who like plants, and who want to grow plants
 
+### Major Components
+1. plant registration
+2. Provide plant information
+3. Push and toast notification
+4. Recommendation of plant list
+5. shopping mall linkage
+6. Plant Diary
+7. personal profile
+
+
 ### Adventages
 
 1. Can see various information about curious plants
