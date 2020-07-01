@@ -8,6 +8,12 @@ Raising plants that have a lot to consider, such as the time of watering, the ti
 
 Target: People who are currently growing plants, who like plants, and who want to grow plants
 
+### Team info
+1. 201835410 김규연 (sally6251@naver.com)
+2. 201835434 김주현 (infenitel@naver.com)
+3. 201835440 김하경 (gkrudgkrud10@naver.com)
+4. 201835489 이소라 (ehrqor39@naver.com)
+
 ### Major Components
 1. plant registration
 2. Provide plant information
