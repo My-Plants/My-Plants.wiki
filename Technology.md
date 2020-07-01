@@ -6,12 +6,12 @@
 
 ## Notification
 
-#Weather notification
+# Weather notification
 1. Identify the current status through SharedPreferences to determine whether to notify according to the Switch button on/off status.
 2. Read the SharedPreferences value and call the createNotification function when Recive is included (state on).
 3. Depending on the parsing weather data, display the appropriate push notification.
 
-#Water cycle notification
+# Water cycle notification
 1. Read the nickname and date (the date of plant addition) from sql.
 2. Save the current date for water cycle calculation as well.
 3. Calculate the two dates saved and post a push notification that today is a watering day.
