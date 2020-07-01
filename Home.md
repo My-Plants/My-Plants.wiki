@@ -1,1 +1,1 @@
-Welcome to the My-Plants wiki!
+# Welcome to the My-Plants!
