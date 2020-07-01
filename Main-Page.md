@@ -29,7 +29,7 @@ Target: People who are currently growing plants, who like plants, and who want t
 1. Weather API
 2. Plant dataset(excel file) parsing
 3. Calendar Implementation
-4. Toast, Banner notification
+4. Push, Toast, Banner notification
 5. Naver Shopping interlicked
 
 ## Timeline
