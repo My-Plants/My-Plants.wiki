@@ -1,4 +1,3 @@
-[My Plants Demo](https://www.youtube.com/watch?v=1gEEA9Ro8vk&feature=youtu.be)
 
 ### Welcome to the My-Plants!
 
