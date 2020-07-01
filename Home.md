@@ -1,7 +1,7 @@
 ### Welcome to the My-Plants!
 
 ## [Demo Video](https://youtu.be/1gEEA9Ro8vk)
-<iframe width="560" height="315" src="1gEEA9Ro8vk&feature=youtu.be" frameborder="0" allowfullscreen></iframe>
+<iframe width="560" height="315" src="1gEEA9Ro8vk&feature" frameborder="0" allowfullscreen></iframe>
 
 ## Description
 Raising plants that have a lot to consider, such as the time of watering, the time of powdering, the weather, etc …
